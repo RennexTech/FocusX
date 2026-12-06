@@ -1,6 +1,6 @@
-Version 20.2 November 29th 2026:
+Version 20.4 November 29th 2026 written in C++ winapi which is much faster compared to python tkinter:
 
-<img width="1042" height="672" alt="image" src="https://github.com/user-attachments/assets/29f7d7ed-b8b4-41c7-a513-928aef972aa8" />
+<img width="1417" height="613" alt="image" src="https://github.com/user-attachments/assets/c5885e21-821f-48a7-91be-07e57e076a1e" />
 
 ⏳The Pomodoro timer for those who ‘accidentally’ code for 7 hours straight, forget to blink.<br>
 ⏳For devs who treat hydration and eating as optional features. <br>
