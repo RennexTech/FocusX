@@ -2,6 +2,8 @@ Version 20.4 November 29th 2026 written in C++ winapi which is much faster compa
 
 <img width="1417" height="613" alt="image" src="https://github.com/user-attachments/assets/c5885e21-821f-48a7-91be-07e57e076a1e" />
 
+I'll write it to run on other operating systems in future. For now, its windows only.
+
 ⏳The Pomodoro timer for those who ‘accidentally’ code for 7 hours straight, forget to blink.<br>
 ⏳For devs who treat hydration and eating as optional features. <br>
 ⏳The Pomodoro timer for terminal addicts who said ‘just 10 more minutes’... 5 hours ago.<br>
