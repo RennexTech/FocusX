@@ -1,6 +1,5 @@
-Version 20.4 November 29th 2026 written in C++ winapi which is much faster compared to python tkinter:
-
-<img width="1417" height="613" alt="image" src="https://github.com/user-attachments/assets/c5885e21-821f-48a7-91be-07e57e076a1e" />
+Version 22 since the number 21 isn't my favorite, version 21 was sent to a blackhole:
+<img width="1680" height="979" alt="image" src="https://github.com/user-attachments/assets/4aef1e27-3003-4efb-ac4f-ee36e798db4a" />
 
 I'll write it to run on other operating systems in future. For now, its windows only.
 
