@@ -1,6 +1,9 @@
 Version 22 since the number 21 isn't my favorite, version 21 was sent to a blackhole:
 <img width="1680" height="979" alt="image" src="https://github.com/user-attachments/assets/4aef1e27-3003-4efb-ac4f-ee36e798db4a" />
 
+<img width="1680" height="979" alt="image" src="https://github.com/user-attachments/assets/e2186ff2-a5a5-4de4-9a8c-ae2f1c121eea" />
+
+
 I'll write it to run on other operating systems in future. For now, its windows only.
 
 ⏳The Pomodoro timer for those who ‘accidentally’ code for 7 hours straight, forget to blink.<br>
