@@ -1,4 +1,4 @@
-Version 22 since the number 21 isn't my favorite, version 21 was sent to a blackhole:
+Version 22, skipped version 21 since this upgrade is a beast!!! 🕳️
 <img width="1680" height="979" alt="image" src="https://github.com/user-attachments/assets/4aef1e27-3003-4efb-ac4f-ee36e798db4a" />
 
 
