@@ -17,5 +17,5 @@ Port + big upgrade of the WinAPI FocusX. One codebase for Windows, macOS and Lin
 
 ## Notes
 - Real keyboard/mouse blocking: Windows (low-level hooks) and macOS (needs Accessibility permission). On Linux it is a fullscreen input grab: works on X11, Wayland cannot block other apps.
-- The macOS path and the Windows build were written against the Qt docs but only the Linux build was run here, so give the first Windows/macOS build a smoke test.
+- The macOS path and the Windows build were written against the Qt docs but only the Linux build was run and tested, so give the first Windows/macOS build a smoke test. Update: Windows build also tested.
 - Data lives in `%APPDATA%\FocusX` (settings.ini, history.json, tasks.json, timetable.json).
