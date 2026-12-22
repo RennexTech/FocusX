@@ -16,4 +16,4 @@ FocusX helps you to take breaks for stretching, and its a perfect tool if combin
 For the old versions use: 
 _**pip install pynput comtypes pycaw ntplib tzlocal psutil pywin32 pygame**_
 
-Have a nice time!
+Have a nice time!💥💖😎
