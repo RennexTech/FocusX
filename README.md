@@ -1,6 +1,9 @@
 Version 22, skipped version 21 since this upgrade is a beast!!! 🕳️
 <img width="1680" height="979" alt="image" src="https://github.com/user-attachments/assets/4aef1e27-3003-4efb-ac4f-ee36e798db4a" />
 
+💥💥 Note for the OLD VERSIONS !!!!💥💥
+Never use Pyinstaller to compile the app.
+Use Nuitka, coz it compiles down to C and hooks your keyboard and mouse properly. 
 
 ⏳The Pomodoro timer for those who ‘accidentally’ code for 7 hours straight, forget to blink.<br>
 ⏳For devs who treat hydration and eating as optional features. <br>
